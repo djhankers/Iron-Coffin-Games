@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Iron Coffin Games - Halloween Store</title>
+ 
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <link href="assets/css/styles.css" rel="stylesheet" />
+</head>
+
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg">
+      <div class="container">
+        <a class="navbar-brand" href="#">
+          <img src="assets/images/image-removebg-preview.png" alt="Iron Coffin Games Logo" width="70"
+            class="d-inline-block align-middle" />
+          Iron Coffin Games
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavDropdown">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="blogs.html">Blogs</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            <li class="nav-item position-relative">
+              <a class="nav-link" href="basket.html">
+                Basket
+                <span id="basket-count" style="position: absolute; top: 2px; right: -18px; background: red; color: white; border-radius: 50%; padding: 2px 7px; font-size: 0.8rem; font-weight: bold; display: none;">0</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Youtube -->
+  <div class="video-section text-center my-5">
+    <h2>Halloween - The Game</h2>
+    <p style="color:#ff9900;">The Trailer... The Game Coming Soon...</p>
+    <div class="ratio ratio-16x9" style="max-width: 80%; margin: auto;">
+      <iframe 
+        src="https://www.youtube.com/embed/oG6tb9Cmmx4?autoplay=1&start=0&end=100&loop=1&playlist=oG6tb9Cmmx4" 
+        title="YouTube video player" 
+        frameborder="0"
+        allow="autoplay; encrypted-media" 
+        allowfullscreen>
+      </iframe>
+    </div>
+  </div>
+
+  <div class="text-center my-5">
+    <h1>What's Trending at the Moment?</h1>
+  </div>
+
+  <!-- Carousel -->
+  <div id="gameCarousel" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-wrapper">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#gameCarousel" data-bs-slide-to="0" class="active"></button>
+      <button type="button" data-bs-target="#gameCarousel" data-bs-slide-to="1"></button>
+      <button type="button" data-bs-target="#gameCarousel" data-bs-slide-to="2"></button>
+    </div>
+
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <div class="ratio ratio-16x9">
+          <iframe src="https://www.youtube.com/embed/sRa9oeo5KiY" title="Phasmophobia Trailer" ></iframe>
+        </div>
+        <div class="carousel-caption d-none d-md-block">
+          <h5>Phasmophobia</h5>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <div class="ratio ratio-16x9">
+          <iframe src="https://www.youtube.com/embed/JEGxnpGqEaE" title="Buckshot Roulette Trailer" ></iframe>
+        </div>
+        <div class="carousel-caption d-none d-md-block">
+          <h5>Buckshot Roulette</h5>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <div class="ratio ratio-16x9">
+          <iframe src="https://www.youtube.com/embed/m5RB0Ej1mFg" title="Lethal Company Trailer" ></iframe>
+        </div>
+        <div class="carousel-caption d-none d-md-block">
+          <h5>Lethal Company</h5>
+        </div>
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#gameCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#gameCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+    </div>
+  </div>
+
+  <!-- Games -->
+   <br>
+   <br>
+<section class="game-cards">
+  <div class="game-card">
+  <img src="assets/images/phasmo.jpg" alt="Phasmophobia">
+    <div class="game-info">
+      <h5>Phasmophobia</h5>
+      <p>Genre: Horror, Co-op</p>
+      <p class="sale">Community Recommended Game!</p>
+      <p class="price">£16.75</p>
+      <div class="card-actions">
+        <button type="button" class="btn btn-danger" onclick="addToBasket('Phasmophobia')">Add to Basket</button>
+        <a href="phasmo.html" class="btn btn-warning">Learn More</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="game-card">
+  <img src="assets/images/buck.jpg" alt="Buckshot Roulette">
+    <div class="game-info">
+      <h5>Buckshot Roulette</h5>
+      <p>Genre: Action, Roguelike</p>
+      <p class="price">£1.49</p>
+      <div class="card-actions">
+        <button class="btn btn-danger" onclick="addToBasket('Buckshot Roulette')">Add to Basket</button>
+        <a href="buckshot.html" class="btn btn-warning">Learn More</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="game-card">
+  <img src="assets/images/lethal.jpg" alt="Lethal Company">
+    <div class="game-info">
+      <h5>Lethal Company</h5>
+      <p>Genre: Survival, Co-op</p>
+      <p class="sale">Our Most Recommended Game!</p>
+      <p class="price">£8.59</p>
+      <div class="card-actions">
+        <button class="btn btn-danger" onclick="addToBasket('Lethal Company')">Add to Basket</button>
+        <a href="lethalcomp.html" class="btn btn-warning">Learn More</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="game-card">
+  <img src="assets/images/halflife.jpg" alt="Half-Life Alyx">
+    <div class="game-info">
+      <h5>Half-Life: Alyx</h5>
+      <p>Genre: VR, FPS</p>
+      <p class="sale">Sale!</p>
+      <p class="price"><s>£49.99</s><br>£45.99</p>
+      <div class="card-actions">
+        <button class="btn btn-danger" onclick="addToBasket('Half-Life: Alyx')">Add to Basket</button>
+        <a href="halflife.html" class="btn btn-warning">Learn More</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="game-card">
+  <img src="assets/images/dead.jpg" alt="Dead Space">
+    <div class="game-info">
+      <h5>Dead Space</h5>
+      <p>Genre: Action, Roguelike</p>
+      <p class="price">£49.99</p>
+      <div class="card-actions">
+        <button class="btn btn-danger" onclick="addToBasket('Dead Space')">Add to Basket</button>
+        <a href="dead.html" class="btn btn-warning">Learn More</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="game-card">
+  <img src="assets/images/amnesia.jpg" alt="Amnesia">
+    <div class="game-info">
+      <h5>Amnesia</h5>
+      <p>Genre: Adventure, Horror</p>
+      <p class="sale">Sale!</p>
+      <p class="price">£16.75</p>
+      <div class="card-actions">
+        <button class="btn btn-danger" onclick="addToBasket('Amnesia')">Add to Basket</button>
+        <a href="amnesia.html" class="btn btn-warning">Learn More</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="game-card">
+  <img src="assets/images/resident.jpg" alt="Resident Evil BioHazard">
+    <div class="game-info">
+      <h5>Resident Evil BioHazard</h5>
+      <p>Genre: Horror, Survival</p>
+      <p class="price">£15.98</p>
+      <div class="card-actions">
+        <button class="btn btn-danger" onclick="addToBasket('Resident Evil BioHazard')">Add to Basket</button>
+        <a href="resident.html" class="btn btn-warning">Learn More</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Categories -->
+  <div class="text-center my-5">
+    <h1>Categories</h1>
+  </div>
+  <section class="categories-section">
+    <div class="game-card">
+  <img src="assets/images/adventure-horror.png" alt="Adventure Horror">
+      <div class="game-info">
+        <h5>Adventure Horror</h5>
+        <p>Genre: Horror, Survival, Adventure</p>
+        <button>View Adventure Games</button>
+      </div>
+    </div>
+
+    <div class="game-card">
+  <img src="assets/images/action-horror.png" alt="Action Horror">
+      <div class="game-info">
+        <h5>Action Horror</h5>
+        <p>Genre: Horror, Fast-Paced, Action</p>
+        <button>View Action Horror Games</button>
+      </div>
+    </div>
+
+    <div class="game-card">
+  <img src="assets/images/sci-fi-horror.png" alt="Sci-Fi Horror">
+      <div class="game-info">
+        <h5>Sci-Fi Horror</h5>
+        <p>Genre: Horror, Space, Aliens, Adventure</p>
+        <button>View Sci-Fi Games</button>
+      </div>
+    </div>
+  </section>
+
+  <footer class="text-center text-white" style="background-color: #ff9900;">
+    <div class="container p-4 pb-0">
+      <section class="">
+        <p class="d-flex justify-content-center align-items-center">
+          <span class="me-3">Buy Game Pass here!</span>
+          <button data-mdb-ripple-init type="button" class="btn btn-outline-light btn-rounded">
+            Sign up!
+          </button>
+        </p>
+      </section>
+
+    </div>
+
+    <div class="text-center p-3" style="background-color: rgba(0, 0, 0, 0.2);">
+      © 2025 Copyright:
+      <a class="text-white" href="https://djhankers.github.io/My-Portfolio-/">Dylan Hankers - Founder of Iron Coffin Games.</a>
+    </div>
+  </footer>
+</section>
+
+
+  <!-- Consolidated JS -->
+  <script src="assets/js/main.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.min.js"></script>
+</body>
+</html>
